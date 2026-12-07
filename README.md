@@ -1,4 +1,4 @@
-<img width="1101" height="2268" alt="image" src="https://github.com/user-attachments/assets/77e5e7f4-b18d-409d-8580-1a37099e83d0" />## Hi there 👋
+## Hi there 👋
 
 <!--
 **mauriciopereiro/mauriciopereiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
