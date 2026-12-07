@@ -83,8 +83,5 @@ Atualmente tenho interesse especial em temas relacionados a:
 LinkedIn:
 www.linkedin.com/in/mauricio-pereiro
 
-Email:
-mauricio.pereiro@yahoo.co.in
-
 ---
 Transformando dados, processos e experiência humana em melhores decisões.
